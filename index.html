@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Entrada</title><style>
-body{margin:0;min-height:100vh;display:grid;place-items:center;background:#111;color:#eee;font:18px/1.5 system-ui,sans-serif}form{width:min(340px,86vw);background:#000;border:4px solid #fff;padding:24px}label{display:block;margin-bottom:8px}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#111;color:#eee;font:18px/1.5 system-ui,sans-serif}form{box-sizing:border-box;width:min(390px,92vw);background:#000;border:4px solid #fff;padding:24px}label{display:block;margin-bottom:8px}
 input,button{box-sizing:border-box;width:100%;font:inherit;padding:10px 12px;border:3px solid #fff;background:#111;color:#fff;border-radius:0}button{margin-top:12px;background:#ffd23c;color:#000;border-color:#ffd23c;cursor:pointer;font-weight:600}button:disabled{opacity:.6;cursor:default}:focus-visible{outline:3px solid #ffd23c;outline-offset:2px}p{margin:12px 0 0;min-height:1.5em}
 </style></head><body><form><label for="s">Senha</label><input id="s" type="password" autocomplete="current-password" required><button>Entrar</button><p role="status"></p></form><script>
 (()=>{const F=document.querySelector('form'),I=F.querySelector('input'),B=F.querySelector('button'),M=F.querySelector('p'),K='cangotes-chave',b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
